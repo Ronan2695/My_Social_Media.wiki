@@ -1,3 +1,5 @@
+**# Sample_Social_Media Web App**
+
 This is a sample social media web application based on the MEAN STACK(MongoDB, ExpressJS, NodeJS, AngularJS). The functionality of the webapp only includes creating posts, adding comments and also a profile page for different users.
 
 **## Functionality of the web app**
